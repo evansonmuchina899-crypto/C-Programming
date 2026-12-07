@@ -1,0 +1,6 @@
+# Ignore compiled C programs
+*.exe
+
+# Ignore object files
+*.o
+*.obj
